@@ -41,6 +41,7 @@ The images shown above were generated using the _vtu_ files produced by the prog
 #include <deal.II/dofs/dof_handler.h>
 #include <deal.II/numerics/vector_tools.h>
 #include <deal.II/fe/mapping_q_generic.h>
+#include <deal.II/fe/fe_q.h>
 
 #include <iostream>
 #include <fstream>
@@ -55,6 +56,7 @@ class TestFunction: public Function<dim>
 public:
   double value(const Point<dim> &p, const unsigned int component = 0) const
   {
+    (void)component;
     double v = 0;
     for(int d = 0; d < dim; ++d)
     {
