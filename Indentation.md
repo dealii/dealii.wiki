@@ -2,7 +2,7 @@ We enforce certain code formatting and prevent other stylistic issues automatica
 
 ## Overview
 
-deal.II uses clang-format 11.1 to normalize indentation across all source files. clang-format is a program that, like a compiler, reads the lines of code in a file, but then simply prints it out again in a way that uses a common style; for example, it uses a common maximal line length, knows whether or not there should be a space between an `if` and the opening parenthesis, and so on. The behavior of clang-format s controlled by a style file that is provided at
+deal.II uses clang-format 16.0.6 to normalize indentation across all source files. clang-format is a program that, like a compiler, reads the lines of code in a file, but then simply prints it out again in a way that uses a common style; for example, it uses a common maximal line length, knows whether or not there should be a space between an `if` and the opening parenthesis, and so on. The behavior of clang-format s controlled by a style file that is provided at
 ```bash
 ${SOURCE_DIR}/.clang-format
 ```
