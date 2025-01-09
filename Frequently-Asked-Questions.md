@@ -2831,6 +2831,8 @@ adequate for it.
 The step-29 tutorial program shows how this is done for a complex-valued
 Helmholtz problem.
 
+On the other hand, you can also work directly with complex numbers. step-58 does this, for example, but to avoid the issue with iterative solvers that may not be correct when computing inner products and perhaps products with the transpose/Hermitian of the matrix, it uses a direct solver.
+
 ### How can I solve a problem with a system of PDEs instead of a single equation?
 
 The easiest way to do this is setting up a system finite element after you
