@@ -31,7 +31,7 @@ make indent
 from inside your build directory, to indent all source files that have been changed recently. 
 If the system you are working on has more than one version of clang-format installed (or if it is not in the path) you should replace the above make indent command with
 ```bash
-make DEAL_II_CLANG_FORMAT=/path/to/clang-11.1/clang-format indent
+make DEAL_II_CLANG_FORMAT=/path/to/clang-16.0.6/clang-format indent
 ```
 to point to the correct executable. 
 
