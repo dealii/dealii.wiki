@@ -102,16 +102,14 @@ This page collects a few answers to questions that have frequently been asked ab
 
 ## General questions on deal.II
 
-### Can I use/implement triangles/tetrahedra in deal.II?
+### Can I use triangles/tetrahedra in deal.II?
 
-Can I use/implement triangles/tetrahedra in deal.II?
-
-This is truly one of the most frequently asked questions. The short answer is: 
-Yes, you can. Since release 9.3, we provide an experimental simplex and mixed
+This used to be one of the most frequently asked questions, because historically deal.II only supported quadrilateral and hexahedral meshes. But this is history; the short answer to the question is: 
+Yes, you can. Since release 9.3, we provide simplex and mixed
 mesh support. To get started, see the tests (`tests/simplex`) and the 
 [Simplex](https://www.dealii.org/developer/doxygen/deal.II/group__simplex.html) module page.
 
-The implementation is quite mature; current limitations include that no adaptive-mesh 
+The implementation is quite mature; current limitations include that no adaptive mesh 
 refinement is supported and only a few low-order finite elements are implemented.
 But since it is quite new and not all functions in the library could be tested 
 for the new mesh type (see also the old comment answering this same question about 
