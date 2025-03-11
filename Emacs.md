@@ -1,10 +1,6 @@
 # Notes on using emacs for deal.II
 
-# Introduction
-
-Emacs used to be the tool most of the deal.II developers worked with day in and day out. However, this has more to do with the fact that these people started to use computers in the late 1980s and early 1990s when emacs was a state-of-the-art editor. This is no longer the case, and so we have moved on. The purpose of this site is simply to present the set of emacs macros that have been used to format most of the deal.II source code.
-
-If you want to use this style and you still happen to use emacs then the following emacs elisp macros are for you:
+Emacs used to be the tool most of the deal.II developers worked with day in and day out, and indeed continues to be used on a daily basis by several of the developers (as their main tool, or for smaller editing jobs). deal.II's indentation is today defined via a `.clang-format` file in the top-level directory, and we run `clang-format` (automatically) before every pull request merge to ensure that this indentation style is uniformly used. Emacs can be configured to do the same, but if you want something that is "reasonably close", then the following emacs elisp macros are for you:
 
 ```elisp
 ;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
@@ -14,12 +10,9 @@ If you want to use this style and you still happen to use emacs then the followi
 ;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
 
 (defun deal-indentation ()
-"Install the indentation offsets used in the deal.II source code.
-All contributions to the library should follow this indentation in
-order to maintain a common look and feel as well as avoiding
-unnecessary diffs in the archives.
-
-The function is intended as a part of the cc-mode-startup-fun hook."
+"Install a set of indentation offsets that approximate the ones
+used in the deal.II source code. The function is intended as a 
+part of the cc-mode-startup-fun hook."
 
   (setq c-echo-semantic-information-p t)
   (setq c-basic-offset 2)
@@ -80,7 +73,7 @@ The function is intended as a part of the cc-mode-startup-fun hook."
 )
 
 (defun deal-newline ()
-"Setup emacs to automatically insert newlines and indentation before
+"Set up emacs to automatically insert newlines and indentation before
 and after semicolon or braces, like it is done in the deal.II coding style."
   (define-key c++-mode-map "\C-m" 'newline-and-indent)
   (setq c-hanging-braces-alist '((defun-open        . (before after))
