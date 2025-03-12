@@ -1,6 +1,8 @@
 # Notes on using emacs for deal.II
 
-Emacs used to be the tool most of the deal.II developers worked with day in and day out, and indeed continues to be used on a daily basis by several of the developers (as their main tool, or for smaller editing jobs). deal.II's indentation is today defined via a `.clang-format` file in the top-level directory, and we run `clang-format` (automatically) before every pull request merge to ensure that this indentation style is uniformly used. Emacs can be configured to do the same, but if you want something that is "reasonably close", then the following emacs elisp macros are for you:
+Emacs used to be the tool most of the deal.II developers worked with day in and day out, and indeed continues to be used on a daily basis by several of the developers (as their main tool, or for smaller editing jobs). By itself, without further configuration, it is basically a powerful text-editor. It becomes a fully fledged IDE if appropriately customized by loading additional packages and customizing them to your needs -- a task that can be lengthy but rewarding if your brain works the way Emacs works. An example configuration for a different C++ project (but one based on deal.II) can be found on the [webpage](https://sapphirepp.org/latest/ide.html) of that project. 
+
+If, on the other hand, all you intend to use Emacs for is as a plain text editor setup, you can copy the elisp code snippet below into your .emacs file. It helps you with the indentation of the code. deal.II's indentation is today defined via a `.clang-format` file in the top-level directory, and we run `clang-format` (automatically) before every pull request merge to ensure that this indentation style is uniformly used. Emacs can be configured to do the same, but if you want something that is "reasonably close", then the following emacs elisp macros are for you:
 
 ```elisp
 ;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
