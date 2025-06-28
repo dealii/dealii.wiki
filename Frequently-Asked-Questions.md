@@ -5,7 +5,7 @@ This page collects a few answers to questions that have frequently been asked ab
   * [The deal.II FAQ](#the-dealii-faq)
     * [Table of Contents](#table-of-contents)
     * [General questions on deal.II](#general-questions-on-dealii)
-      * [Can I use/implement triangles/tetrahedra in deal.II?](#can-i-useimplement-trianglestetrahedra-in-dealii)
+      * [Can I use triangles/tetrahedra in deal.II?](#can-i-use-trianglestetrahedra-in-dealii)
       * [I'm stuck!](#im-stuck)
       * [I'm not sure the mailing list is the right place to ask ...](#im-not-sure-the-mailing-list-is-the-right-place-to-ask-)
       * [How fast is deal.II?](#how-fast-is-dealii)
