@@ -104,21 +104,39 @@ This page collects a few answers to questions that have frequently been asked ab
 
 ### Can I use triangles/tetrahedra in deal.II?
 
-This used to be one of the most frequently asked questions, because historically deal.II only supported quadrilateral and hexahedral meshes. But this is history; the short answer to the question is: 
-Yes, you can. Since release 9.3, we provide simplex and mixed
+This used to be one of the most frequently asked questions, 
+because historically deal.II only supported quadrilateral and hexahedral meshes.
+But this is history; the short answer to the question is: 
+Yes, you can! Since release 9.3, we provide simplex and mixed
 mesh support. To get started, see the tests (`tests/simplex`) and the 
 [Simplex](https://www.dealii.org/developer/doxygen/deal.II/group__simplex.html) module page.
 
-The implementation is quite mature; current limitations include that no adaptive mesh 
-refinement is supported and only a few low-order finite elements are implemented.
-But since it is quite new and not all functions in the library could be tested 
-for the new mesh type (see also the old comment answering this same question about 
+The implementation of triangles and tetrahedra (collectively named simplicies)
+covers the most common use-cases, i.e.,
+1. low-order Lagrange elements (via `FE_SimplexP`)
+2. elements suitable for mass lumping (via `FE_SimplexP_Bubbles`)
+3. support for parallel calculations (via `parallel::shared::Triangulation` and `parallel::fullydistributed::Triangulation`).
+
+Current limitations include
+1. No mesh adaptivity in 3d.
+2. No `p`-refinement.
+3. Some library functions (such as `GridGenerator::extract_boundary_mesh()` do not yet work with simplices. If you call these functions with simplex meshes then they will throw exceptions.
+
+deal.II also support mixed meshes, i.e., meshes (in 2d) containing both triangles and
+quadrilaterals or (in 3d) tetrahedra, hexahedra, pyramids, and wedges. At the present
+time mixed meshes only support (bi-,tri-) linear finite elements and do not support mesh
+adaptivity or refinement.
+
+The deal.II developers are continuing to work on closing the gaps between the
+hypercube and simplex elements. Since we have not yet achieved feature parity
+the implementation is marked as 'experimental', even though the present implementation
+has been used for years in active research projects and publications.
+(see also the old comment answering this same question about 
 the complexity of making deal.II work on simplex meshes: "Making triangles and 
 tetrahedra work [in deal.II] would certainly involve having to write several ten 
 thousand lines of code, and to make it usable in all the rest of the library 
 would require auditing a very significant fraction of the 600,000 lines of code 
-that make up deal.II today."), we have labeled the simplex/mixed-mesh support as 
-experimental. 
+that make up deal.II today.")
 
 ### I'm stuck!
 
