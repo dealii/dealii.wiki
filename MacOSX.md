@@ -2,12 +2,11 @@
 
 <!-- No auto-Table of Contents support! -->
 
-If you are running one of the newer ARM devices (M1, M2, etc.), please see https://github.com/dealii/dealii/wiki/Apple-ARM-M1-OSX instead. If you are using
-an Intel laptop, please read on.
+If you are running one of the newer ARM devices (M1, M2, etc.) and want to compile deal.II yourself, please see https://github.com/dealii/dealii/wiki/Apple-ARM-M1-OSX. 
 
 ## Installing the prepacked image file
 
-The easiest way to install dealII on Mac OS X is by downloading the prepackaged `.dmg` file from the download page. Simply download and drag the `deal.II.app` to the `/Applications/` folder.
+The easiest way to install dealII on Mac OS X is by downloading the prepackaged `.dmg` file from the download page. Simply download and drag the `deal.II.app` to the `/Applications/` folder. The intel version of the package lags behind the arm version, i.e., it may take some time for the latest intel image to come out, for lack of hardware where this can actually be built.
 
 The application is only a launcher for the `Terminal.app` application, which sets all required variables for deal.II to work correctly on your system.
 
