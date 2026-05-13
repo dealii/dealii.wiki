@@ -404,7 +404,7 @@ The problem stems from the fact that by default, the GOTO BLAS will simply
 grab all cores of the system for its own use, and -- before your `main()`
 function even starts, allow the main thread to use only a single core. (For
 the technically interested: it sets the processor scheduling affinity mask,
-using `set_sched_affinity` to a single bit.)
+using `sched_setaffinity` to a single bit.)
 
 When the TBB initialization runs, still before `main()` starts, it will
 find that it can only run on a single core and will consequently not be
