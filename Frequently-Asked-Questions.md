@@ -359,11 +359,12 @@ however.
 
 ### Does deal.II support shared memory parallel computing?
 
-Yes. deal.II supports multithreading with the help of the
+Yes. deal.II supports multithreading with the help of the [Taskflow](https://taskflow.github.io/) or
 [Threading Building Blocks (TBB)
-library](http://www.threadingbuildingblocks.org). It is enabled by default and
-can be controlled via the `DEAL_II_WITH_THREADS` configuration toggle
-passed to `cmake` (see the deal.II readme file).
+library](http://www.threadingbuildingblocks.org). Unless neither of these libraries has been detected by CMake, threading is
+enabled by default.
+
+Many operations within deal.II are parallelized with threads, but in practice, the majority of compute time in most codes is spent on assembling linear systems and on solving them. The former happens in user code, and so parallelization of assembly has to happen there -- see for example step-9 and a number of other programs that use the `WorkStream` framework. Parallelizing the solver using threads is more difficult because, typically, most of the time is spent in the preconditioners that are very difficult to parallelize with threads. If run time is a critical concern for you, you should consider parallelizing via message passing -- see the next section.
 
 ### Does deal.II support parallel computing with message passing?
 
