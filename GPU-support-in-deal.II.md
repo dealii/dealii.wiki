@@ -14,7 +14,7 @@ is built using the Kokkos library for performance portability. As such, it can b
 and on modern GPUs from all major vendors (NVIDIA, AMD, Intel).
 
 To enable GPU support, Kokkos needs to be configured with one of the GPU backends enabled. For this, Kokkos needs to be configured
-as an external library. For a normal deal.II build, we bundle a version of Kokkos, but this only supports the CPU backend.
+as an external library. For a normal deal.II build, we bundle a version of Kokkos, but this only supports the serial backend (running on CPUs).
 
 You can either configure Kokkos separately or within a build of Trilinos. The easiest way to achieve this is to use 
 [candi](https://github.com/dealii/candi) and enabling CUDA, HIP, or SYCL support in the `candi.cfg` and installing
