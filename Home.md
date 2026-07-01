@@ -14,6 +14,7 @@ In case you have questions, contact  the [deal.II mailing list](https://www.deal
 * Apple/MacOS: see wiki pages [MacOSX](https://github.com/dealii/dealii/wiki/MacOSX) and [Apple ARM M1 OSX](https://github.com/dealii/dealii/wiki/Apple-ARM-M1-OSX)
 * Homebrew/Linuxbrew on MacOSX and Linux: see [deal.II on Homebrew Linuxbrew](https://github.com/dealii/dealii/wiki/deal.II-on-Homebrew---Linuxbrew)
 * Windows: see wiki page [Windows](https://github.com/dealii/dealii/wiki/Windows#using-dealii-on-native-windows)
+* [GPU Instructions](https://github.com/dealii/dealii/wiki/GPU-support-in-deal.II)
 * Spack: see [deal.II in Spack](https://github.com/dealii/dealii/wiki/deal.II-in-Spack)
 * Docker: see [Docker Images](https://github.com/dealii/dealii/wiki/Docker-Images)
 * [Power architecture](https://github.com/dealii/dealii/wiki/Power-architecture)
