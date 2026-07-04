@@ -36,7 +36,7 @@ With a working Kokkos installation, deal.II with external Kokkos can be configur
       -D DEAL_II_MPI_WITH_DEVICE_SUPPORT=OFF
 ```
 where you can turn on MPI device support if your MPI installation is "device aware". This is typically
-available on supercomputers but not on a standard workstation.
+available on supercomputers but not on a standard workstation. Enabling device aware MPI significantly improves performance on computations with more than one GPU. 
 
 Finally, you also need to specify the correct compiler wrapper for deal.II to use. For CUDA
 this is
@@ -52,3 +52,4 @@ and for SYCL
       -D CMAKE_CXX_COMPILER=icpx
 ```
 
+# 
