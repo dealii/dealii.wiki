@@ -5,7 +5,7 @@ solving linear systems on devices:
 1. Using existing linear algebra libraries and solvers for assembled matices (using PETSc/HYPRE or Trilinos)
 2. Using the deal.II Portable Matrix-free framework (using Kokkos)
 
-For now, we only discuss the matrix-free approach as used in step-64 and step-104.
+For now, we only discuss the matrix-free approach as used in [step-64](https://dealii.org/developer/doxygen/deal.II/step_64.html) and [step-104](https://dealii.org/developer/doxygen/deal.II/step_104.html).
 
 # Portable Matrix-free support
 
