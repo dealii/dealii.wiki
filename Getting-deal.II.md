@@ -110,7 +110,7 @@ apt-get install build-essential cmake ninja-build gdb git-core mold
   We provide packages to several linux distributions as shown under 
   "Linux distributions" at https://www.dealii.org/download.html
 
-  If you are running Ubuntu 22.04 or 24.04 you can use deal.II version 9.6.0 using:
+  If you are running Ubuntu 24.04 you can use deal.II version 9.8.0 using:
 ```
 export REPO=ppa:ginggs/deal.ii-9.8.0-backports
 
