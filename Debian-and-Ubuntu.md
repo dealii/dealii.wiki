@@ -2,7 +2,7 @@
 
 Based on your version of Ubuntu and Debian, the default packaged version of deal.II varies. We also have backports that bring newer version to older distributions. Here is the overview:
 
-- Ubuntu 24.04: default: 9.5.1, supported backports: 9.7.1, 9.6.0
+- Ubuntu 24.04: default: 9.5.1, supported backports: 9.8.0, 9.7.1, 9.6.0
 - Ubuntu 22.04: default: 9.3.2, supported backports: 9.7.1, 9.6.0, 9.5.1, 9.4.0
 - Ubuntu 20.04: default: 9.1.1, supported backports: 9.5.1, 9.4.0, 9.3.2, 9.2.0
 - Ubuntu 18.04: default: 8.5.1, supported backports: 9.2.0
@@ -27,7 +27,7 @@ apt-get update && apt-get install -y software-properties-common
 add-apt-repository $REPO
 apt-get update
 apt-get install libdeal.ii-dev
-apt-get install build-essential cmake ninja-build gdb git-core
+apt-get install build-essential cmake ninja-build gdb git-core mold
 ```
 
 ## Installing the tutorial steps
