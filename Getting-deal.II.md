@@ -80,13 +80,13 @@ wsl --install
 ```
 sudo -i
 
-export REPO=ppa:ginggs/deal.ii-9.6.0-backports
+export REPO=ppa:ginggs/deal.ii-9.8.0-backports
 
 apt-get update && apt-get install -y software-properties-common
 add-apt-repository $REPO
 apt-get update
 apt-get install libdeal.ii-dev
-apt-get install build-essential cmake ninja-build gdb git-core
+apt-get install build-essential cmake ninja-build gdb git-core mold
 ```
   5. Optional: install [VS Code](https://code.visualstudio.com/)
      with the "c++" and the "WSL" extension.
